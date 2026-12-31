@@ -2,16 +2,16 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background: #23392f;
-  color: #f4efe2;
+  background: #f5efe0;
+  color: #2e2a24;
   font-family: "Avenir Next", Avenir, "Segoe UI", Roboto, sans-serif;
 }
 main { max-width: 40rem; margin: 0 auto; padding: clamp(2rem, 9vh, 6rem) 1.25rem 3rem; }
 h1 { margin: 0; font-size: clamp(2.25rem, 9vw, 3.5rem); line-height: 1.05; letter-spacing: -.02em; }
-.intro { margin: .6rem 0 2.25rem; font-size: 1.125rem; color: #c9d3c5; }
+.intro { margin: .6rem 0 2.25rem; font-size: 1.125rem; color: #665d50; }
 
 /* Die Links liegen wie Spieleschachteln übereinander. */
-.stack { list-style: none; margin: 0; padding: 0 0 6px; border-bottom: 6px solid #15241d; }
+.stack { list-style: none; margin: 0; padding: 0 0 6px; border-bottom: 6px solid #d8ccb4; }
 .stack li:nth-child(3n+1) { margin: 0 3% 0 0; }
 .stack li:nth-child(3n+2) { margin: 0 0 0 2%; }
 .stack li:nth-child(3n) { margin: 0 1% 0 1%; }
@@ -33,5 +33,5 @@ h1 { margin: 0; font-size: clamp(2.25rem, 9vw, 3.5rem); line-height: 1.05; lette
 .box small { display: block; margin-top: .2rem; font-size: 1rem; }
 .box:hover { transform: translateX(10px); }
 .box:active { transform: translateX(4px); }
-.box:focus-visible { outline: 3px solid #f4d06f; outline-offset: 3px; }
+.box:focus-visible { outline: 3px solid #2e2a24; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .box { transition: none; } .box:hover, .box:active { transform: none; } }
