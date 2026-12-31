@@ -21,14 +21,14 @@ h1 { margin: 0; font-size: clamp(2.25rem, 9vw, 3.5rem); line-height: 1.05; lette
   gap: 1.1rem;
   min-height: 6.5rem;
   margin-top: 6px;
-  padding: 1rem 1.25rem;
+  padding: .75rem 1.25rem 1.5rem .75rem;
   border-radius: 4px;
   background: linear-gradient(#0003, #0003) bottom / 100% 12px no-repeat var(--box);
   color: #fff;
   text-decoration: none;
   transition: transform .15s ease-out;
 }
-.box svg { flex: none; width: 3rem; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.box img { flex: none; width: 7rem; height: 7.5rem; object-fit: contain; }
 .box strong { display: block; font-size: 1.5rem; line-height: 1.2; }
 .box small { display: block; margin-top: .2rem; font-size: 1rem; }
 .box:hover { transform: translateX(10px); }
