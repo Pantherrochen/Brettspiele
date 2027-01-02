@@ -36,9 +36,9 @@ h1 { margin: 0 0 2.25rem; font-size: clamp(2.25rem, 9vw, 3.5rem); line-height: 1
 .box:focus-visible { outline: 3px solid #2e2a24; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .box { transition: none; } .box:hover, .box:active { transform: none; } }
 
-footer { margin-top: 1.5rem; font-size: .875rem; line-height: 1.45; color: #665d50; }
-footer p { margin: .5rem 0 0; }
-footer a { color: inherit; }
+footer{max-width:60ch;margin:24px auto 0;padding:0;border:0;text-align:center;color:#665d50;font:400 12px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:normal}
+footer p{max-width:none;margin:0 0 6px;font-size:inherit}
+footer a{color:inherit}
 
 /* Handy: kompakter, damit alle Spiele ohne Scrollen sichtbar sind. */
 @media (max-width: 30rem) {
