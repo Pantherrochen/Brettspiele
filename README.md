@@ -1,4 +1,4 @@
-# Brettspiel Helfer
+# Brettspiel App
 
 Startseite mit Links zu Apps und Webseiten für Brettspiele.
 
